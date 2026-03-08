@@ -1,0 +1,61 @@
+{
+  "offsets": {
+    "GWorld": "0xB5F6F60",
+    "Uleve": "0x38",
+    "GameInstance": "0x1D8",
+    "GameState": "0x178",
+    "PlayerArray": "0xA0",
+
+    "LocalPlayers": "0x40",
+    "PlayerController": "0x38",
+    "PlayerCameraManager": "0x0520",
+    "AcknowledgedPawn": "0x0510",
+    "MyHUD": "0x0518",
+    "UniqueID": "0x30",
+
+    "Mesh": "0x04E8",
+    "RootComponent": "0x0288",
+    "RelativeLocation": "0x0170",
+    "RelativeRotation": "0x0170",
+    "ComponentToWorld": "0x2D0",
+    "Dormant": "0x100",
+    "Dormant2": "0x101",
+
+    "PlayerState": "0x0480",
+    "TeamComponent": "0x6A8",
+    "TeamIndex": "0xE8",
+
+    "DamageHandler": "0xc68",
+    "Health": "0x200",
+    "DamageSections": "0x1E8",
+    "DamageType": "0x118",
+    "HP": "0x124",
+    "MaxHP": "0x128",
+
+    "InventoryEnemy": "0xBF0",
+    "CurrentEquip": "0x248",
+    "IDWeapons": "0x18",
+    "NameStructure": "0x18",
+
+    "BoneArray": "0x0730",
+    "BoneCount": "0x738",
+    "BoneCached": "0x740",
+
+    "BomSide": "0x4dc",
+    "DefuseProcess": "0x4f0",
+    "SpikeTime": "0x4d4",
+    "Hasdefused": "0x4dd",
+    "CurrentDefuseSection": "0x504",
+
+    "names_state": "0xB6E2A40",
+    "fnamepool": "0xB5074C0",
+
+    "shadowregion": "0x84C08",
+    "qword": "0x84C20",
+    "byte": "0x84CD0",
+    "oldshadowregion": "0x82708",
+    "oldqword": "0x82720",
+    "oldbyte": "0x827D0"
+
+  }
+}
